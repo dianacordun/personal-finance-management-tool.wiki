@@ -5,6 +5,7 @@
 [Design Patterns.pdf](https://github.com/user-attachments/files/18414160/WW-AMSS.-.Design.Patterns-140125-174647.pdf)
 
 [Contribuții proiect.pdf](https://github.com/user-attachments/files/18414171/WW-AMSS.-.Contribu.ii.proiect-140125-174734.pdf)
+[Demo](https://youtu.be/DWjwyPUZpeg)
 
 ## Diagrama generala - Workflow
 
